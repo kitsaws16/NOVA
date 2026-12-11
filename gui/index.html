@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verity</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-icon">✦</div>
+                <span>VERITY</span>
+            </div>
+            <div class="status">
+                <span class="status-dot"></span>
+                Ready
+            </div>
+        </header>
+
+        <main class="chat" id="chat">
+            <div class="welcome" id="welcome">
+                <h1>How can I help?</h1>
+                <p>Your personal AI assistant.</p>
+            </div>
+        </main>
+
+        <footer class="input-area">
+            <div class="input-box">
+                <input
+                    type="text"
+                    id="message-input"
+                    placeholder="Message Verity..."
+                    autocomplete="off"
+                >
+                <button id="send-button" aria-label="Send message">
+                    ↑
+                </button>
+            </div>
+            <p class="disclaimer">Verity can make mistakes. Verify important information.</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

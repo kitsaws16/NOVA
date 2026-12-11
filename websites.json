@@ -1,0 +1,32 @@
+{
+    "youtube": {
+        "url": "https://www.youtube.com"
+    },
+    "google": {
+        "url": "https://www.google.com"
+    },
+    "instagram": {
+        "url": "https://instagram.com/"
+    },
+    "spotify": {
+        "url": "https://open.spotify.com"
+    },
+    "reddit": {
+        "url": "https://www.reddit.com"
+    },
+    "reddix": {
+        "url": "https://reddix.com/"
+    },
+    "cdot": {
+        "url": "https://www.cdot.in/"
+    },
+    "blockbench": {
+        "url": "https://blockbench.net/?ref=podcrash.com"
+    },
+    "bulbapeda": {
+        "url": "https://bulbapedia.bulbagarden.net/"
+    },
+    "roblox": {
+        "url": "https://about.roblox.com/"
+    }
+}
